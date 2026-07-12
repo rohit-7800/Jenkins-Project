@@ -9,3 +9,13 @@ pipeline {
     }
   }
 }
+post {
+  success {
+    echo " Pipeline Pass "
+  }
+  failure {
+    echo " Pipeline Fail "
+  }
+}
+
+
