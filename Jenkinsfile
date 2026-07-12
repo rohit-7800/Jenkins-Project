@@ -8,7 +8,7 @@ pipeline {
       }
     }
   }
-}
+
 post {
   success {
     echo " Pipeline Pass "
@@ -16,6 +16,8 @@ post {
   failure {
     echo " Pipeline Fail "
   }
-}
+ }  
+}  
+
 
 
